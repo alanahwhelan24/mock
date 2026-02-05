@@ -1,0 +1,23 @@
+#Question16_A_HL
+#Enter your name here: alanah whelan
+
+welcome = print("Welcome to my feedback tracker")
+userImput = print("please enter a rating from 1 - 5:")
+
+ratings = []
+ratings.append(userImput)
+
+for userImput in range > 5:
+    print("please enter a rating from 1 - 5:")
+    +1
+
+
+    
+     
+
+print(ratings)
+# if ratings >= 5:
+#     print("Welcome to my feedback tracker")
+#     +1
+# else:
+#       
